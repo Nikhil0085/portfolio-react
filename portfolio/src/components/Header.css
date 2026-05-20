@@ -1,0 +1,59 @@
+
+.header {
+  width: 100%;
+  min-height: 40vh; /* not full screen now */
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: flex-start;   /* move content to TOP */
+
+  padding-top: 80px;         /* push content slightly down */
+  text-align: center;
+}
+
+
+.header-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.header-content h2 {
+  font-size: 28px;
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.header-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background-color: #38bdf8;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0ea5e9;
+}
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px; /* 🔥 THIS CREATES SPACE */
+}
+
+
+ .header-image img {
+  width: 200px;
+  border-radius: 50%;
+} 
